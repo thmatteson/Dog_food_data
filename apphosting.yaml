@@ -1,0 +1,20 @@
+# Firebase App Hosting config for deploying this Next.js (SSR) app.
+# See: https://firebase.google.com/docs/app-hosting
+#
+# Set runtime env vars / secrets here (or in the Firebase console). The Admin SDK
+# uses Application Default Credentials on App Hosting, so no service-account key
+# is needed in production — server components query Firestore directly.
+
+runConfig:
+  minInstances: 0
+  maxInstances: 2
+  concurrency: 80
+
+env:
+  - variable: FIREBASE_PROJECT_ID
+    value: dog-food-data-local
+  # Public Firebase web config (safe to expose to the browser):
+  # - variable: NEXT_PUBLIC_FIREBASE_PROJECT_ID
+  #   value: your-project-id
+  # - variable: NEXT_PUBLIC_FIREBASE_API_KEY
+  #   value: your-api-key
