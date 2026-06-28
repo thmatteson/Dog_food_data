@@ -117,7 +117,15 @@
       "kcalPerCup": 365
     },
     "ingredients": "Brewers rice, corn, chicken fat, brown rice, natural flavors, chicken by-product meal, dried plain beet pulp, wheat gluten, fish oil, calcium carbonate, potassium chloride, powdered psyllium seed husk, sodium silico aluminate, DL-methionine, salt, L-lysine, fructooligosaccharides, choline chloride, taurine, potassium citrate, vitamins, magnesium oxide, L-tryptophan, marigold extract, trace minerals, rosemary extract, preserved with mixed tocopherols and citric acid.",
-    "medicalNotes": "Therapeutic renal diet with restricted, high-quality protein (10.5–14.5%) and low phosphorus (max 0.42%) plus EPA+DHA to reduce kidney workload in CKD. The 'S' palatability variant. Use only under veterinary supervision."
+    "medicalNotes": "Therapeutic renal diet with restricted, high-quality protein (10.5–14.5%) and low phosphorus (max 0.42%) plus EPA+DHA to reduce kidney workload in CKD. The 'S' palatability variant. Use only under veterinary supervision.",
+    "documents": [
+      {
+        "label": "Royal Canin Veterinary Diets — At-A-Glance Reference",
+        "type": "nutrient_guide",
+        "url": "https://savma.vetmed.ucdavis.edu/sites/g/files/dgvnsk5966/files/inline-files/Royal_Canin_Veterinary_Diets_At-A-Glance.pdf",
+        "retrievedAt": "2026-06-28"
+      }
+    ]
   },
   "royal-canin-gastrointestinal": {
     "guaranteedAnalysis": {
@@ -140,7 +148,15 @@
     },
     "ingredients": "Chicken by-product meal, brown rice, corn, brewers rice, chicken fat, natural flavors, egg product, corn protein meal, dried plain beet pulp, vegetable oil, monocalcium phosphate, fish oil, calcium carbonate, powdered cellulose, salt, potassium chloride, powdered psyllium seed husk, sodium aluminosilicate, fructooligosaccharides, choline chloride, marine microalgae oil, vitamins, hydrolyzed yeast, DL-methionine, trace minerals, taurine, marigold extract, rosemary extract, preserved with mixed tocopherols and citric acid.",
     "medicalNotes": "High-energy, highly digestible GI diet with prebiotics and EPA+DHA to support digestive health and reduce intestinal load. Use under veterinary supervision.",
-    "aafcoStatement": "ROYAL CANIN® Canine GASTROINTESTINAL dry is formulated to meet the nutritional levels established by the AAFCO Dog Food Nutrient Profiles for maintenance."
+    "aafcoStatement": "ROYAL CANIN® Canine GASTROINTESTINAL dry is formulated to meet the nutritional levels established by the AAFCO Dog Food Nutrient Profiles for maintenance.",
+    "documents": [
+      {
+        "label": "Royal Canin Veterinary Diets — At-A-Glance Reference",
+        "type": "nutrient_guide",
+        "url": "https://savma.vetmed.ucdavis.edu/sites/g/files/dgvnsk5966/files/inline-files/Royal_Canin_Veterinary_Diets_At-A-Glance.pdf",
+        "retrievedAt": "2026-06-28"
+      }
+    ]
   },
   "royal-canin-urinary-so": {
     "guaranteedAnalysis": {
@@ -165,7 +181,15 @@
     },
     "ingredients": "Brewers rice, corn, chicken fat, chicken by-product meal, brewers rice flour, corn gluten meal, natural flavors, salt, powdered cellulose, potassium chloride, vegetable oil, calcium sulfate, fish oil, monocalcium phosphate, DL-methionine, fructooligosaccharides, L-lysine, choline chloride, taurine, vitamins, trace minerals, marigold extract, L-tryptophan, rosemary extract, preserved with mixed tocopherols and citric acid.",
     "medicalNotes": "Dissolution/prevention urinary diet that produces undersaturated urine to dissolve struvite and reduce struvite/calcium oxalate recurrence; controlled magnesium (max 0.08%). Use under veterinary supervision.",
-    "aafcoStatement": "ROYAL CANIN® Canine URINARY SO dry is formulated to meet the nutritional levels established by the AAFCO Dog Food Nutrient Profiles for maintenance."
+    "aafcoStatement": "ROYAL CANIN® Canine URINARY SO dry is formulated to meet the nutritional levels established by the AAFCO Dog Food Nutrient Profiles for maintenance.",
+    "documents": [
+      {
+        "label": "Royal Canin Veterinary Diets — At-A-Glance Reference",
+        "type": "nutrient_guide",
+        "url": "https://savma.vetmed.ucdavis.edu/sites/g/files/dgvnsk5966/files/inline-files/Royal_Canin_Veterinary_Diets_At-A-Glance.pdf",
+        "retrievedAt": "2026-06-28"
+      }
+    ]
   },
   "purina-ppvd-nf-kidney": {
     "guaranteedAnalysis": {
@@ -185,7 +209,15 @@
       }
     },
     "ingredients": "Whole grain corn, rice, dried egg product, animal fat preserved with mixed tocopherols, sugar, glycerin, liver flavor, natural flavor, dried whey, sodium caseinate, calcium carbonate, vegetable oil, L-Lysine monohydrochloride, potassium chloride, fish oil, potassium citrate, salt, Vitamin E supplement, choline chloride, zinc sulfate, L-Tryptophan, ferrous sulfate, mono and dicalcium phosphate, niacin, manganese sulfate, Vitamin A, thiamine mononitrate, calcium pantothenate, riboflavin, copper sulfate, Vitamin B-12, pyridoxine hydrochloride, garlic oil, folic acid, menadione sodium bisulfite complex, calcium iodate, biotin, Vitamin D-3, sodium selenite.",
-    "medicalNotes": "Reduced-protein (12.5% min), low-phosphorus (max 0.4%), sodium-restricted renal diet for dogs with chronic kidney disease. SKU 3810010265. Requires a veterinary prescription."
+    "medicalNotes": "Reduced-protein (12.5% min), low-phosphorus (max 0.4%), sodium-restricted renal diet for dogs with chronic kidney disease. SKU 3810010265. Requires a veterinary prescription.",
+    "documents": [
+      {
+        "label": "Pro Plan Veterinary Diets Product Guide (2025)",
+        "type": "nutrient_guide",
+        "url": "https://www.proplanvet.com/media/wysiwyg/Vet_Direct/PDF/2025_Digital_PPVD_Product_Guide.pdf",
+        "retrievedAt": "2026-06-28"
+      }
+    ]
   },
   "purina-ppvd-en-gastroenteric": {
     "guaranteedAnalysis": {
@@ -203,6 +235,14 @@
       }
     },
     "ingredients": "Brewers rice, whole grain corn, corn protein meal, chicken meal, animal fat preserved with mixed-tocopherols, mono and dicalcium phosphate, natural flavor, coconut oil, glycerin, wheat bran, potassium chloride, calcium carbonate, sodium bicarbonate, salt, soybean oil, fish oil, L-Lysine monohydrochloride, L-Threonine, Vitamin E supplement, zinc proteinate, choline chloride, dried colostrum, L-ascorbyl-2-polyphosphate, ferrous sulfate, manganese proteinate, L-Tryptophan, niacin, thiamine mononitrate, calcium pantothenate, Vitamin A, copper proteinate, riboflavin, Vitamin B-12, pyridoxine hydrochloride, folic acid, garlic oil, menadione sodium bisulfite complex, biotin, calcium iodate, Vitamin D-3, sodium selenite.",
-    "medicalNotes": "Highly digestible, energy-dense low-fiber GI diet with added colostrum to support digestion during enteropathy/maldigestion. SKU 3810010760. Requires a veterinary prescription."
+    "medicalNotes": "Highly digestible, energy-dense low-fiber GI diet with added colostrum to support digestion during enteropathy/maldigestion. SKU 3810010760. Requires a veterinary prescription.",
+    "documents": [
+      {
+        "label": "Pro Plan Veterinary Diets Product Guide (2025)",
+        "type": "nutrient_guide",
+        "url": "https://www.proplanvet.com/media/wysiwyg/Vet_Direct/PDF/2025_Digital_PPVD_Product_Guide.pdf",
+        "retrievedAt": "2026-06-28"
+      }
+    ]
   }
 }

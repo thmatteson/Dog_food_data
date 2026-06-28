@@ -69,6 +69,29 @@ npm run scrape -- --url https://www.chewy.com/.../dp/54691   # single product
 - Parser test: `npm run test:parser` (runs against `data/fixtures/chewy-sample.html`).
 - Scheduled refresh: `functions/src/index.ts` (`refreshChewyData`).
 
+## Importing vet data (Claude for Chrome)
+
+Manufacturer sites block datacenter IPs, so vet-focused nutrition data is compiled
+with **Claude for Chrome** (residential IP / vet-portal logins) and imported here:
+
+```bash
+# 1. Paste Claude-for-Chrome JSON into data/imports/chrome-YYYYMMDD.json
+#    (each record needs a "_seedId" matching a product id in data/seed-products.ts)
+npm run import        # -> data/vet-overrides.generated.json (layered onto the seed)
+```
+
+`data/seed-products.ts` merges these overrides on top of the hand-written base
+(manufacturer dry-matter analysis, extended nutrients, refreshed kcal, ingredients),
+idempotently. See `scripts/import-chrome-data.ts`.
+
+**Linking manufacturer PDFs (link-only):** to attach a veterinary nutrient-guide PDF,
+add a `documents` array to the record — it renders as a "Veterinary Documents" link on
+the product page. We link to the manufacturer's URL (no rehosting). Add this line to the
+Claude-for-Chrome prompt so PDFs are captured automatically:
+
+> *If a downloadable nutrient-guide or product-information PDF is linked on the page,
+> include it as `documents: [{ label, type: "nutrient_guide", url, retrievedAt }]`.*
+
 ## Data model
 
 `Product` (`src/lib/types.ts`) is the contract for the Firestore `products`

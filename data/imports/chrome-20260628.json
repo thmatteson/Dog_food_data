@@ -51,6 +51,7 @@
   },
   {
     "_seedId": "royal-canin-renal-support-s",
+    "documents": [{ "label": "Royal Canin Veterinary Diets — At-A-Glance Reference", "type": "nutrient_guide", "url": "https://savma.vetmed.ucdavis.edu/sites/g/files/dgvnsk5966/files/inline-files/Royal_Canin_Veterinary_Diets_At-A-Glance.pdf", "retrievedAt": "2026-06-28" }],
     "brand": "Royal Canin", "productLine": "Veterinary Diet", "name": "Canine Renal Support S Dry",
     "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["renal"],
     "guaranteedAnalysis": { "crudeProteinMin": 10.5, "crudeProteinMax": 14.5, "crudeFatMin": 16.0, "crudeFiberMax": 3.7, "moistureMax": 10.0, "phosphorus": 0.42, "phosphorusBasis": "max", "epaDhaMin": 0.28 },
@@ -61,6 +62,7 @@
   },
   {
     "_seedId": "royal-canin-gastrointestinal",
+    "documents": [{ "label": "Royal Canin Veterinary Diets — At-A-Glance Reference", "type": "nutrient_guide", "url": "https://savma.vetmed.ucdavis.edu/sites/g/files/dgvnsk5966/files/inline-files/Royal_Canin_Veterinary_Diets_At-A-Glance.pdf", "retrievedAt": "2026-06-28" }],
     "brand": "Royal Canin", "productLine": "Veterinary Diet", "name": "Canine Gastrointestinal Dry",
     "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["gi"],
     "aafcoStatement": "ROYAL CANIN® Canine GASTROINTESTINAL dry is formulated to meet the nutritional levels established by the AAFCO Dog Food Nutrient Profiles for maintenance.",
@@ -72,6 +74,7 @@
   },
   {
     "_seedId": "royal-canin-urinary-so",
+    "documents": [{ "label": "Royal Canin Veterinary Diets — At-A-Glance Reference", "type": "nutrient_guide", "url": "https://savma.vetmed.ucdavis.edu/sites/g/files/dgvnsk5966/files/inline-files/Royal_Canin_Veterinary_Diets_At-A-Glance.pdf", "retrievedAt": "2026-06-28" }],
     "brand": "Royal Canin", "productLine": "Veterinary Diet", "name": "Canine Urinary SO Dry",
     "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["urinary"],
     "aafcoStatement": "ROYAL CANIN® Canine URINARY SO dry is formulated to meet the nutritional levels established by the AAFCO Dog Food Nutrient Profiles for maintenance.",
@@ -83,6 +86,7 @@
   },
   {
     "_seedId": "purina-ppvd-nf-kidney",
+    "documents": [{ "label": "Pro Plan Veterinary Diets Product Guide (2025)", "type": "nutrient_guide", "url": "https://www.proplanvet.com/media/wysiwyg/Vet_Direct/PDF/2025_Digital_PPVD_Product_Guide.pdf", "retrievedAt": "2026-06-28" }],
     "brand": "Purina Pro Plan", "productLine": "Veterinary Diets", "name": "NF Kidney Function Dry",
     "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["renal"],
     "guaranteedAnalysis": { "crudeProteinMin": 12.5, "crudeFatMin": 13.0, "crudeFiberMax": 2.5, "moistureMax": 12.0, "ashMax": 5.0, "calcium": 0.5, "calciumBasis": "min", "phosphorus": 0.4, "phosphorusBasis": "max", "sodium": 0.4, "sodiumBasis": "max" },
@@ -93,6 +97,7 @@
   },
   {
     "_seedId": "purina-ppvd-en-gastroenteric",
+    "documents": [{ "label": "Pro Plan Veterinary Diets Product Guide (2025)", "type": "nutrient_guide", "url": "https://www.proplanvet.com/media/wysiwyg/Vet_Direct/PDF/2025_Digital_PPVD_Product_Guide.pdf", "retrievedAt": "2026-06-28" }],
     "brand": "Purina Pro Plan", "productLine": "Veterinary Diets", "name": "EN Gastroenteric Dry",
     "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["gi"],
     "guaranteedAnalysis": { "crudeProteinMin": 23.0, "crudeFatMin": 10.5, "crudeFiberMax": 2.0, "moistureMax": 12.0, "ashMax": 8.0, "calcium": 1.1, "calciumBasis": "min", "phosphorus": 0.9, "phosphorusBasis": "min" },
