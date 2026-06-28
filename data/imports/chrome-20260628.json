@@ -1,0 +1,104 @@
+[
+  {
+    "_seedId": "hills-pd-kd-kidney-chicken",
+    "brand": "Hill's", "productLine": "Prescription Diet", "name": "k/d Kidney Care with Chicken",
+    "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["renal"],
+    "dryMatterAnalysis": { "protein": 15.6, "fat": 21.1, "crudeFiber": 1.5, "calcium": 0.79, "phosphorus": 0.29, "potassium": 0.75, "sodium": 0.17, "magnesium": 0.1, "omega3": 0.85 },
+    "caloricContent": { "kcalPerKg": 3991, "kcalPerCup": 419, "kcalPerCan": null },
+    "ingredients": "Brewers Rice, Chicken Fat, Brown Rice, Whole Grain Sorghum, Chicken, Dried Beet Pulp, Egg Product, Hydrolyzed Chicken Flavor, Corn Protein Meal, Fish Oil, Pork Liver Flavor, Calcium Carbonate, Lactic Acid, Soybean Oil, L-Lysine, Potassium Chloride, Betaine, Whole Grain Oats, DL-Methionine, Fructooligosaccharides (FOS), vitamins, Potassium Citrate, Choline Chloride, L-Threonine, Iodized Salt, Taurine, minerals, L-Tryptophan, L-Carnitine, Magnesium Oxide, Mixed Tocopherols for freshness, Natural Flavors, Beta-Carotene.",
+    "medicalNotes": "Therapeutic renal diet with reduced phosphorus (0.29% DM) and controlled, high-quality protein to reduce kidney workload; contains ActivBiome+ Kidney Defense prebiotic blend and is appetite-enhancing for inappetent CKD patients. Use only under veterinary supervision.",
+    "sources": [{ "label": "Hill's Prescription Diet k/d Kidney Care with Chicken Dry — product page", "url": "https://www.hillspet.com/dog-food/prescription-diet-kd-current-kidney-care-dry", "retrievedAt": "2026-06-28" }]
+  },
+  {
+    "_seedId": "hills-pd-id-digestive-chicken",
+    "brand": "Hill's", "productLine": "Prescription Diet", "name": "i/d Digestive Care Chicken Flavor",
+    "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["gi"],
+    "dryMatterAnalysis": { "protein": 26.2, "fat": 13.6, "crudeFiber": 2.0, "calcium": 0.87, "phosphorus": 0.6, "potassium": 0.85, "sodium": 0.38, "magnesium": 0.109, "taurine": 0.12, "omega6": 2.93 },
+    "caloricContent": { "kcalPerKg": 3589, "kcalPerCup": 356, "kcalPerCan": null },
+    "ingredients": "Chicken, Cracked Pearled Barley, Brown Rice, Brewers Rice, Whole Grain Corn, Corn Protein Meal, Chicken Fat, Chicken Meal, Egg Product, Chicken Liver Flavor, Pork Liver Flavor, Ground Pecan Shells, Lactic Acid, Potassium Chloride, Flaxseed, Dried Beet Pulp, Calcium Carbonate, Dried Citrus Pulp, L-Lysine, Choline Chloride, Fish Oil, Iodized Salt, Pressed Cranberries, L-Threonine, vitamins, L-Tryptophan, Taurine, minerals, DL-Methionine, Mixed Tocopherols for freshness, Natural Flavors, Magnesium Oxide, Beta-Carotene.",
+    "medicalNotes": "Highly digestible, moderate-fat GI diet with ActivBiome+ prebiotic technology and added prebiotic fiber to support the gut microbiome during acute or chronic digestive upset. Use under veterinary supervision.",
+    "sources": [{ "label": "Hill's Prescription Diet i/d Digestive Care Chicken Flavor Dry — product page", "url": "https://www.hillspet.com/dog-food/prescription-diet-id-digestive-care-dry", "retrievedAt": "2026-06-28" }]
+  },
+  {
+    "_seedId": "hills-pd-cd-multicare-urinary",
+    "brand": "Hill's", "productLine": "Prescription Diet", "name": "c/d Multicare Urinary Care Chicken Flavor",
+    "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["urinary"],
+    "dryMatterAnalysis": { "protein": 22.2, "fat": 16.5, "crudeFiber": 1.5, "calcium": 0.62, "phosphorus": 0.57, "potassium": 0.7, "sodium": 0.24, "magnesium": 0.099, "omega3": 0.81 },
+    "caloricContent": { "kcalPerKg": 3820, "kcalPerCup": 379, "kcalPerCan": null },
+    "ingredients": "Whole Grain Corn, Brewers Rice, Chicken Meal, Chicken Fat, Corn Protein Meal, Soybean Meal, Egg Product, Chicken Liver Flavor, Soybean Oil, Flaxseed, Pork Liver Flavor, Lactic Acid, L-Lysine, Calcium Sulfate, Fish Oil, Potassium Chloride, Iodized Salt, Choline Chloride, Potassium Citrate, vitamins, Taurine, minerals, Mixed Tocopherols for freshness, L-Carnitine, Natural Flavors, Beta-Carotene.",
+    "medicalNotes": "Reduced-mineral urinary diet formulated to produce a urinary environment that lowers the risk of struvite and calcium oxalate crystal/stone formation. Controlled magnesium (0.099% DM). Use under veterinary supervision.",
+    "sources": [{ "label": "Hill's Prescription Diet c/d Multicare Urinary Care Chicken Flavor Dry — product page", "url": "https://www.hillspet.com/dog-food/prescription-diet-cd-multicare-urinary-care-dry", "retrievedAt": "2026-06-28" }]
+  },
+  {
+    "_seedId": "hills-pd-metabolic-weight",
+    "brand": "Hill's", "productLine": "Prescription Diet", "name": "Metabolic Weight Management Chicken Flavor",
+    "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["weight"],
+    "dryMatterAnalysis": { "protein": 28.0, "fat": 11.7, "crudeFiber": 13.6, "calcium": 1.05, "phosphorus": 0.76, "potassium": 0.81, "sodium": 0.3, "magnesium": 0.139, "carnitinePpm": 337.3 },
+    "caloricContent": { "kcalPerKg": 3124, "kcalPerCup": 257, "kcalPerCan": null },
+    "ingredients": "Whole Grain Wheat, Whole Grain Corn, Chicken Meal, Powdered Cellulose, Soybean Meal, Corn Gluten Meal, Dried Beet Pulp, Dried Tomato Pomace, Hydrolyzed Chicken Flavor, Chicken Fat, Flaxseed, Coconut Oil, Lactic Acid, DL-Methionine, L-Lysine, Carrots, Potassium Chloride, Iodized Salt, Lipoic Acid, vitamins, Choline Chloride, minerals, Taurine, L-Carnitine, Mixed Tocopherols for freshness, Natural Flavors, Beta-Carotene.",
+    "medicalNotes": "High-fiber (13.6% DM), low-fat, calorie-restricted weight-loss/maintenance diet with a fuel-metabolism nutrient profile to promote fat loss while preserving lean mass. Use under veterinary supervision.",
+    "sources": [{ "label": "Hill's Prescription Diet Metabolic Weight Management Chicken Flavor Dry — product page", "url": "https://www.hillspet.com/dog-food/prescription-diet-metabolic-weight-management-dry", "retrievedAt": "2026-06-28" }]
+  },
+  {
+    "_seedId": "hills-pd-hd-heart",
+    "brand": "Hill's", "productLine": "Prescription Diet", "name": "h/d Heart Care Chicken Flavor",
+    "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["cardiac"],
+    "dryMatterAnalysis": { "protein": 19.8, "fat": 21.2, "crudeFiber": 1.6, "calcium": 0.7, "phosphorus": 0.45, "potassium": 0.75, "sodium": 0.11, "chloride": 0.34, "magnesium": 0.14, "omega3": 0.33, "omega6": 4.98, "carnitinePpm": 375 },
+    "caloricContent": { "kcalPerKg": 4002, "kcalPerCup": 420, "kcalPerCan": null },
+    "ingredients": "Whole Grain Wheat, Whole Grain Corn, Chicken Fat, Chicken By-Product Meal, Cracked Pearled Barley, Corn Protein Meal, Soybean Meal, Chicken Liver Flavor, Soybean Oil, Lactic Acid, Pork Liver Flavor, Calcium Carbonate, Potassium Citrate, L-Lysine, Choline Chloride, vitamins, Taurine, DL-Methionine, Magnesium Oxide, minerals, Iodized Salt, L-Tryptophan, L-Carnitine, Mixed Tocopherols for freshness, Natural Flavors, Beta-Carotene.",
+    "medicalNotes": "Sodium-restricted cardiac diet (0.11% Na DM) with added taurine, L-carnitine and omega-3s to support dogs with heart disease/congestive heart failure. Use under veterinary supervision.",
+    "sources": [{ "label": "Hill's Prescription Diet h/d Heart Care Chicken Flavor Dry — product page", "url": "https://www.hillspet.com/dog-food/prescription-diet-hd-heart-care-dry", "retrievedAt": "2026-06-28" }]
+  },
+  {
+    "_seedId": "royal-canin-renal-support-s",
+    "brand": "Royal Canin", "productLine": "Veterinary Diet", "name": "Canine Renal Support S Dry",
+    "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["renal"],
+    "guaranteedAnalysis": { "crudeProteinMin": 10.5, "crudeProteinMax": 14.5, "crudeFatMin": 16.0, "crudeFiberMax": 3.7, "moistureMax": 10.0, "phosphorus": 0.42, "phosphorusBasis": "max", "epaDhaMin": 0.28 },
+    "caloricContent": { "kcalPerKg": 3879, "kcalPerCup": 365, "kcalPerCan": null },
+    "ingredients": "Brewers rice, corn, chicken fat, brown rice, natural flavors, chicken by-product meal, dried plain beet pulp, wheat gluten, fish oil, calcium carbonate, potassium chloride, powdered psyllium seed husk, sodium silico aluminate, DL-methionine, salt, L-lysine, fructooligosaccharides, choline chloride, taurine, potassium citrate, vitamins, magnesium oxide, L-tryptophan, marigold extract, trace minerals, rosemary extract, preserved with mixed tocopherols and citric acid.",
+    "medicalNotes": "Therapeutic renal diet with restricted, high-quality protein (10.5–14.5%) and low phosphorus (max 0.42%) plus EPA+DHA to reduce kidney workload in CKD. The 'S' palatability variant. Use only under veterinary supervision.",
+    "sources": [{ "label": "Royal Canin Veterinary Canine Renal Support S Dry — product page", "url": "https://www.royalcanin.com/us/dogs/products/vet-products/renal-support-s-4162", "retrievedAt": "2026-06-28" }]
+  },
+  {
+    "_seedId": "royal-canin-gastrointestinal",
+    "brand": "Royal Canin", "productLine": "Veterinary Diet", "name": "Canine Gastrointestinal Dry",
+    "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["gi"],
+    "aafcoStatement": "ROYAL CANIN® Canine GASTROINTESTINAL dry is formulated to meet the nutritional levels established by the AAFCO Dog Food Nutrient Profiles for maintenance.",
+    "guaranteedAnalysis": { "crudeProteinMin": 23.0, "crudeFatMin": 18.0, "crudeFiberMax": 3.7, "moistureMax": 10.0, "sodium": 0.25, "sodiumBasis": "min", "potassiumMin": 0.54, "epaDhaMin": 0.24 },
+    "caloricContent": { "kcalPerKg": 3902, "kcalPerCup": 394, "kcalPerCan": null },
+    "ingredients": "Chicken by-product meal, brown rice, corn, brewers rice, chicken fat, natural flavors, egg product, corn protein meal, dried plain beet pulp, vegetable oil, monocalcium phosphate, fish oil, calcium carbonate, powdered cellulose, salt, potassium chloride, powdered psyllium seed husk, sodium aluminosilicate, fructooligosaccharides, choline chloride, marine microalgae oil, vitamins, hydrolyzed yeast, DL-methionine, trace minerals, taurine, marigold extract, rosemary extract, preserved with mixed tocopherols and citric acid.",
+    "medicalNotes": "High-energy, highly digestible GI diet with prebiotics and EPA+DHA to support digestive health and reduce intestinal load. Use under veterinary supervision.",
+    "sources": [{ "label": "Royal Canin Veterinary Canine Gastrointestinal Dry — product page", "url": "https://www.royalcanin.com/us/dogs/products/vet-products/gastrointestinal-3911", "retrievedAt": "2026-06-28" }]
+  },
+  {
+    "_seedId": "royal-canin-urinary-so",
+    "brand": "Royal Canin", "productLine": "Veterinary Diet", "name": "Canine Urinary SO Dry",
+    "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["urinary"],
+    "aafcoStatement": "ROYAL CANIN® Canine URINARY SO dry is formulated to meet the nutritional levels established by the AAFCO Dog Food Nutrient Profiles for maintenance.",
+    "guaranteedAnalysis": { "crudeProteinMin": 17.0, "crudeFatMin": 15.0, "crudeFiberMax": 3.7, "moistureMax": 10.0, "calcium": 0.75, "calciumBasis": "max", "phosphorus": 0.7, "phosphorusBasis": "max", "magnesium": 0.08, "magnesiumBasis": "max", "epaMin": 0.08, "dhaMin": 0.05 },
+    "caloricContent": { "kcalPerKg": 3741, "kcalPerCup": 333, "kcalPerCan": null },
+    "ingredients": "Brewers rice, corn, chicken fat, chicken by-product meal, brewers rice flour, corn gluten meal, natural flavors, salt, powdered cellulose, potassium chloride, vegetable oil, calcium sulfate, fish oil, monocalcium phosphate, DL-methionine, fructooligosaccharides, L-lysine, choline chloride, taurine, vitamins, trace minerals, marigold extract, L-tryptophan, rosemary extract, preserved with mixed tocopherols and citric acid.",
+    "medicalNotes": "Dissolution/prevention urinary diet that produces undersaturated urine to dissolve struvite and reduce struvite/calcium oxalate recurrence; controlled magnesium (max 0.08%). Use under veterinary supervision.",
+    "sources": [{ "label": "Royal Canin Veterinary Canine Urinary SO Dry — product page", "url": "https://www.royalcanin.com/us/dogs/products/vet-products/urinary-so-3913", "retrievedAt": "2026-06-28" }]
+  },
+  {
+    "_seedId": "purina-ppvd-nf-kidney",
+    "brand": "Purina Pro Plan", "productLine": "Veterinary Diets", "name": "NF Kidney Function Dry",
+    "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["renal"],
+    "guaranteedAnalysis": { "crudeProteinMin": 12.5, "crudeFatMin": 13.0, "crudeFiberMax": 2.5, "moistureMax": 12.0, "ashMax": 5.0, "calcium": 0.5, "calciumBasis": "min", "phosphorus": 0.4, "phosphorusBasis": "max", "sodium": 0.4, "sodiumBasis": "max" },
+    "caloricContent": { "kcalPerKg": null, "kcalPerCup": null, "kcalPerCan": null },
+    "ingredients": "Whole grain corn, rice, dried egg product, animal fat preserved with mixed tocopherols, sugar, glycerin, liver flavor, natural flavor, dried whey, sodium caseinate, calcium carbonate, vegetable oil, L-Lysine monohydrochloride, potassium chloride, fish oil, potassium citrate, salt, Vitamin E supplement, choline chloride, zinc sulfate, L-Tryptophan, ferrous sulfate, mono and dicalcium phosphate, niacin, manganese sulfate, Vitamin A, thiamine mononitrate, calcium pantothenate, riboflavin, copper sulfate, Vitamin B-12, pyridoxine hydrochloride, garlic oil, folic acid, menadione sodium bisulfite complex, calcium iodate, biotin, Vitamin D-3, sodium selenite.",
+    "medicalNotes": "Reduced-protein (12.5% min), low-phosphorus (max 0.4%), sodium-restricted renal diet for dogs with chronic kidney disease. SKU 3810010265. Requires a veterinary prescription.",
+    "sources": [{ "label": "Purina Pro Plan Veterinary Diets NF Kidney Function Dry — Pro Plan Vet Direct", "url": "https://www.proplanvetdirect.com/dry-canine-nf-kidney-function", "retrievedAt": "2026-06-28" }]
+  },
+  {
+    "_seedId": "purina-ppvd-en-gastroenteric",
+    "brand": "Purina Pro Plan", "productLine": "Veterinary Diets", "name": "EN Gastroenteric Dry",
+    "form": "dry", "lifeStage": "adult_maintenance", "isPrescription": true, "therapeuticIndications": ["gi"],
+    "guaranteedAnalysis": { "crudeProteinMin": 23.0, "crudeFatMin": 10.5, "crudeFiberMax": 2.0, "moistureMax": 12.0, "ashMax": 8.0, "calcium": 1.1, "calciumBasis": "min", "phosphorus": 0.9, "phosphorusBasis": "min" },
+    "caloricContent": { "kcalPerKg": null, "kcalPerCup": null, "kcalPerCan": null },
+    "ingredients": "Brewers rice, whole grain corn, corn protein meal, chicken meal, animal fat preserved with mixed-tocopherols, mono and dicalcium phosphate, natural flavor, coconut oil, glycerin, wheat bran, potassium chloride, calcium carbonate, sodium bicarbonate, salt, soybean oil, fish oil, L-Lysine monohydrochloride, L-Threonine, Vitamin E supplement, zinc proteinate, choline chloride, dried colostrum, L-ascorbyl-2-polyphosphate, ferrous sulfate, manganese proteinate, L-Tryptophan, niacin, thiamine mononitrate, calcium pantothenate, Vitamin A, copper proteinate, riboflavin, Vitamin B-12, pyridoxine hydrochloride, folic acid, garlic oil, menadione sodium bisulfite complex, biotin, calcium iodate, Vitamin D-3, sodium selenite.",
+    "medicalNotes": "Highly digestible, energy-dense low-fiber GI diet with added colostrum to support digestion during enteropathy/maldigestion. SKU 3810010760. Requires a veterinary prescription.",
+    "sources": [{ "label": "Purina Pro Plan Veterinary Diets EN Gastroenteric Dry — Pro Plan Vet Direct", "url": "https://www.proplanvetdirect.com/canine-dry-en-gastroenteric", "retrievedAt": "2026-06-28" }]
+  }
+]

@@ -6,7 +6,13 @@
 // MVP and should be re-verified against current labels before clinical use.
 // Each product cites its source URL with the date retrieved.
 
-import type { Product, Source } from "../src/lib/types";
+import type {
+  DryMatterAnalysis,
+  GuaranteedAnalysis,
+  Product,
+  Source,
+} from "../src/lib/types";
+import vetOverrides from "./vet-overrides.generated.json";
 
 const RETRIEVED = "2026-06-20";
 
@@ -39,7 +45,7 @@ const src = (label: string, url: string): Source => ({
   retrievedAt: RETRIEVED,
 });
 
-export const seedProducts: Product[] = [
+const baseProducts: Product[] = [
   // ───────────────────────── Over-the-counter / maintenance ─────────────────
   make({
     id: "hills-sd-adult-chicken-barley",
@@ -722,3 +728,44 @@ export const seedProducts: Product[] = [
     ],
   }),
 ];
+
+// ── Vet-data overrides ──────────────────────────────────────────────────────
+// Layer the imported vet-focused data (data/vet-overrides.generated.json, built
+// by `npm run import` from Claude-for-Chrome output) on top of the base products.
+// Merge is shallow-per-subobject so manufacturer dry-matter, extended as-fed
+// nutrients, refreshed kcal, and richer ingredients fill in without losing base
+// values. Re-running the importer keeps this idempotent.
+
+type Override = Partial<Product> & {
+  guaranteedAnalysis?: Partial<GuaranteedAnalysis> & { basis?: Record<string, "min" | "max"> };
+  manufacturerDryMatter?: DryMatterAnalysis;
+};
+
+const overrideMap = vetOverrides as Record<string, Override>;
+
+function applyOverride(p: Product): Product {
+  const ov = overrideMap[p.id];
+  if (!ov) return p;
+  const ingredients = ov.ingredients ?? p.ingredients;
+  return {
+    ...p,
+    ...ov,
+    guaranteedAnalysis: {
+      ...p.guaranteedAnalysis,
+      ...(ov.guaranteedAnalysis ?? {}),
+      basis: {
+        ...(p.guaranteedAnalysis.basis ?? {}),
+        ...(ov.guaranteedAnalysis?.basis ?? {}),
+      },
+    },
+    caloricContent: { ...p.caloricContent, ...(ov.caloricContent ?? {}) },
+    manufacturerDryMatter: ov.manufacturerDryMatter ?? p.manufacturerDryMatter ?? null,
+    image: p.image, // keep generated bag image
+    sources: p.sources, // keep base citations
+    ingredients,
+    ingredientList: ingredients.split(",").map((s) => s.trim()).filter(Boolean),
+    updatedAt: RETRIEVED,
+  };
+}
+
+export const seedProducts: Product[] = baseProducts.map(applyOverride);

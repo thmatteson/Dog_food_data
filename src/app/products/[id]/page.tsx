@@ -94,7 +94,10 @@ export default async function ProductDetail({
           </div>
 
           <Section title="Guaranteed Analysis">
-            <GuaranteedAnalysisTable ga={product.guaranteedAnalysis} />
+            <GuaranteedAnalysisTable
+              ga={product.guaranteedAnalysis}
+              dm={product.manufacturerDryMatter}
+            />
           </Section>
 
           <Section title="Caloric Content">
@@ -108,6 +111,26 @@ export default async function ProductDetail({
           <Section title="Ingredients">
             <IngredientsList ingredients={product.ingredients} />
           </Section>
+
+          {product.documents && product.documents.length > 0 && (
+            <Section title="Veterinary Documents">
+              <ul className="space-y-2 text-sm">
+                {product.documents.map((d, i) => (
+                  <li key={i}>
+                    <a
+                      href={d.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 font-medium text-teal-700 hover:bg-slate-50"
+                    >
+                      <span aria-hidden>📄</span>
+                      {d.label} (PDF) ↗
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </Section>
+          )}
 
           <Section title="Sources & Citations">
             <SourceCitations product={product} />

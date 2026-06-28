@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "seed": "tsx scripts/seed.ts",
+    "import": "tsx scripts/import-chrome-data.ts",
     "scrape": "tsx scripts/scrape-chewy.ts",
     "gen:images": "tsx scripts/gen-placeholder-images.ts",
     "test:parser": "tsx scripts/test-parser.ts",
