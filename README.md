@@ -92,6 +92,35 @@ Claude-for-Chrome prompt so PDFs are captured automatically:
 > *If a downloadable nutrient-guide or product-information PDF is linked on the page,
 > include it as `documents: [{ label, type: "nutrient_guide", url, retrievedAt }]`.*
 
+## Scraping manufacturer sites (automated)
+
+Pulls **prescription and non-prescription** dog foods directly from manufacturer
+sites (Hill's, Royal Canin, Purina retail + veterinary lines; Blue Buffalo). Fetch
+goes through a **scraping/unlocker API** (beats anti-bot from any host, incl. Cloud
+Functions); each page is parsed by **Claude structured extraction** into the schema,
+with a deterministic fallback.
+
+```bash
+# set SCRAPER_PROVIDER + SCRAPER_API_KEY and ANTHROPIC_API_KEY in .env.local
+npm run scrape:mfr -- --manufacturer hills --max 25 --dry-run   # review artifact
+npm run scrape:mfr -- --manufacturer all --max 40               # discover + upsert
+npm run scrape:mfr -- --url https://www.hillspet.com/dog-food/...  # single page
+```
+
+- Fetch layer + providers: `scripts/lib/fetcher.ts` (ScraperAPI / Zyte / Bright Data).
+- Discovery (sitemap/listing): `scripts/lib/discover.ts`; brand configs: `scripts/lib/manufacturers.ts`.
+- Extractor: `scripts/lib/extract.ts` (Claude + fallback); shared helpers: `src/lib/parse-helpers.ts`.
+- Artifacts written to `data/scraped/<mfr>-<date>.json`; upserts are idempotent by id.
+- Extractor test (offline, deterministic): `npm run test:extract`.
+- Scheduled refresh scaffold: `functions/src/index.ts` (`refreshManufacturerData`).
+
+> **⚠ Terms of Service:** scraping manufacturer sites may violate their ToS. The
+> data captured is factual nutrition information and every value stays cited to its
+> source URL, but review each manufacturer's terms before running at scale. The
+> richest *typical analysis* (per-1000-kcal, full mineral panel) often lives only in
+> vet portals — reachable via the authenticated Claude-for-Chrome route, not public
+> scraping.
+
 ## Data model
 
 `Product` (`src/lib/types.ts`) is the contract for the Firestore `products`

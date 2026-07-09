@@ -37,6 +37,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# scraper run artifacts (audit outputs; regenerated per run)
+/data/scraped/
+
 # firebase
 .firebase/
 firebase-debug.log*

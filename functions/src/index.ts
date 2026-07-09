@@ -43,3 +43,30 @@ export const refreshChewyData = onSchedule(
     );
   }
 );
+
+// Scheduled manufacturer refresh — the "system to update the data". Runs the
+// same pipeline as scripts/scrape-manufacturers.ts (discover -> unlocker-API
+// fetch -> Claude extraction -> upsert). Viable in the cloud because the unlocker
+// API handles anti-bot from any IP. Provide SCRAPER_* and ANTHROPIC_API_KEY as
+// function secrets at deploy time; port the scripts/lib/* modules into functions/
+// (or a shared package) so this function can import them.
+export const refreshManufacturerData = onSchedule(
+  {
+    schedule: "every monday 05:00",
+    timeoutSeconds: 540,
+    memory: "1GiB",
+    secrets: ["SCRAPER_API_KEY", "ANTHROPIC_API_KEY"],
+  },
+  async () => {
+    // Pseudocode (mirrors scripts/scrape-manufacturers.ts):
+    //   for (const mfr of MANUFACTURERS) {
+    //     const urls = await discoverUrls(mfr);
+    //     for (const url of urls) {
+    //       const html = await fetchViaUnlocker(url);
+    //       const product = await extractProduct(html, url);
+    //       if (product) await db.collection("products").doc(product.id).set(product, { merge: true });
+    //     }
+    //   }
+    console.log("refreshManufacturerData scheduled hook ran (wire in scripts/lib pipeline).");
+  }
+);

@@ -10,11 +10,14 @@
     "seed": "tsx scripts/seed.ts",
     "import": "tsx scripts/import-chrome-data.ts",
     "scrape": "tsx scripts/scrape-chewy.ts",
+    "scrape:mfr": "tsx scripts/scrape-manufacturers.ts",
+    "test:extract": "tsx scripts/test-extract.ts",
     "gen:images": "tsx scripts/gen-placeholder-images.ts",
     "test:parser": "tsx scripts/test-parser.ts",
     "emulators": "firebase emulators:start"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.110.0",
     "firebase": "^12.15.0",
     "firebase-admin": "^14.0.0",
     "next": "16.2.9",
